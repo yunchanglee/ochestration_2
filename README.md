@@ -68,9 +68,12 @@ PYTHONPATH=src python3 -m logpulse.cli sample_logs/app_sample.log
 │   └── Antigravity_Orchestration_Complete_Guide.md  # 전체 통합 마스터 교재
 ├── pdf/
 │   └── Antigravity_Orchestration_Complete_Guide.pdf # 인쇄 품질 통합 PDF 교재
+├── ppt/
+│   └── Antigravity_Orchestration_Workshop.pptx      # 발표용 20슬라이드 PPTX 자료
 ├── assets/
 │   ├── images/                                # AI 생성 개념 인포그래픽 (5종)
 │   └── diagrams/                              # 고해상도 정밀 기술 다이어그램 (12종)
+├── scripts/                                   # 다이어그램·PDF·PPTX 자동 빌드 스크립트
 └── examples/
     └── logpulse/                              # 기초→고급 점진 확장 실습 미니 프로젝트
 ```
