@@ -1,0 +1,18 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "description": "위험한 파괴적 셸 명령(rm -rf 등) 사전 경고 예시",
+        "command": "python3 -c \"import sys, os; cmd = os.environ.get('TOOL_INPUT', ''); sys.exit(2 if 'rm -rf /' in cmd else 0)\""
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "edit_file|write_file",
+        "description": "Python 파일 편집 후 문법 오류 즉시 검증",
+        "command": "python3 -m compileall -q src/"
+      }
+    ]
+  }
+}
